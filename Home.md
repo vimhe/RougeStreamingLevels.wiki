@@ -48,15 +48,18 @@ Enter Level : Set "BeginPlayCallStartLogic" true
 
 ![image](https://github.com/user-attachments/assets/de9d50cc-b223-44bd-92e5-6f00fb24a0d8)
 
-RoomPool: Room Type
-RoomNumber: Current sequence room number
-Select Room Grade : room Difficulty
-RandGroup: random sequence room
-NecessaryRoom: Necessary room type
-CheckNecessaryRoomNumber: Check necessary room type previous number 
+* RoomPool: Room Type
+* RoomNumber: Current sequence room number
+* Select Room Grade : room Difficulty
+* RandGroup: random sequence room
+* NecessaryRoom: Necessary room type
+* CheckNecessaryRoomNumber: Check necessary room type previous number 
 
 ![image](https://github.com/user-attachments/assets/6f0785d2-066b-4bed-ab13-225d589353ce)
 
+## 4. Common level data
+
+![image](https://github.com/user-attachments/assets/709b5991-154b-4424-997e-d8ee797093c9)
 
 
 # SubSystem Documents:
