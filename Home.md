@@ -66,5 +66,10 @@ Enter Level : Set "BeginPlayCallStartLogic" true
   Spawn AI System: https://github.com/vimhe/SpawnAI/wiki
   Weapon System: https://github.com/vimhe/AdvancedWeaponSystem/wiki
 
+# Version Update(2015/5/1)
+  Advanced Enemy AI System: https://github.com/vimhe/AdvancedEnemyAI/wiki
+  Camera System : https://github.com/vimhe/AdvancedCameraSystem/wiki
+  Ability System: https://github.com/vimhe/AdvancedAbilitySystem/wiki
+
 
 [Youtube](https://youtu.be/4HAdfBtjtBk)
